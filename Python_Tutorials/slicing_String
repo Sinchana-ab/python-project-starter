@@ -1,0 +1,6 @@
+b = "Hello, World!"
+print(b[-5])
+#start -1, stop length-1, step/decrement -1
+for i in range(-1, -len(b)-1,-1):
+	print(b[i])
+print(b[-5:-2])
